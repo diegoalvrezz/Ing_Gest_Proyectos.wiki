@@ -1,5 +1,5 @@
-# EVALUAR LOS DIFERENTES PRINCIPIOS SCRUM
-# LA IMPORTANCIA DE LOS VALORES ORGANIZACIONALES EN LA ADOPCIÓN DE PRINCIPIOS ÁGILES
+# Evaluar los diferentes principios scrum
+# La importancia de los valores organizacionales en la adopción de principios ágiles
 
 
 
