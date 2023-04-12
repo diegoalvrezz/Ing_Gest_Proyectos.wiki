@@ -1,6 +1,6 @@
 Somos el equipo de trabajo 102 de la Universidad de Burgos del Grado de Ingeniería de la Salud
 
-Raúl Ortega, Diego Vallina, Álvaro Martín, Andrés Arribas; @ror1005, @dva1004, @amr1031, @aaa1041.
+Raúl Ortega, Diego Vallina, Álvaro Martín, Andrés Arribas; @ror1005, @diegoalvrezz, @orellanaaa, @aaa1041.
 
 Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum.
 
