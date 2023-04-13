@@ -1,5 +1,9 @@
-# Evaluar los diferentes principios scrum
-# La importancia de los valores organizacionales en la adopción de principios ágiles
+# Principios
+# Valores
+# Las personas y sus roles
+# Artefactos
+# Eventos
+# Prácticas para flexibilizar scrum
 
 
 
