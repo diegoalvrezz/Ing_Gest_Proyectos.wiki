@@ -19,7 +19,9 @@ Los principales valores de la gestión ágil son la anticipación y la adaptaci�
 diferentes a los de la gestión de proyectos ortodoxa: planificación y control para
 garantizar el cumplimiento del plan.
 ## Los 12 principios son:
+
 <img width="376" alt="image" src="https://user-images.githubusercontent.com/126705295/231793378-b07398fc-3c8b-4521-82b5-11a0674f8dbe.png">
+
 ## Scrum
 Scrum es un modelo de desarrollo ágil caracterizado por:
 - Equipos autónomos y autogestionados que comparten su conocimiento de forma abierta y aprenden juntos.
@@ -30,5 +32,37 @@ No existe una autoridad que determine lo que es scrum y lo que no. Ha cambiado y
 las prácticas deben ayudar a equipos a autogestionarse y mantener un flujo de avance continuo, produciendo resultados de forma iterativa y frecuente.
 
 # Desmontando la gestión de proyectos
+Usaremos como coordenadas tres conceptos y dos modelos de gestión.
+- Los conceptos son: desarrollo, trabajo y conocimiento.
+- Los modelos son: gestión predictiva y gestión evolutiva.
+Todo esto se puede entender dentro de este diagrama:
+
+<img width="355" alt="image" src="https://user-images.githubusercontent.com/126705295/231801029-cde1b664-b25f-4be1-8d14-43af1956ab7c.png">
+
+## Desarrollo
+- En el caso de un desarrollo completo, la descripción de lo que se desea obtener está disponible al inicio del proyecto.
+- En los desarrollos incrementales, la descripción completa de lo que se desea obtener no está disponible al inicio. Se puede gestionar con dos tácticas diferentes:
+ -- Desarrollo incremental continuo.
+ -- Desarrollo iterativo: Emplea técnicas de tiempo prefijado.
+## Trabajo
+- El trabajo secuencial divide el trabajo en fases.
+- Trabajar de forma concurrente significa solapar en el tiempo las diferentes fases.
+## Conocimiento
+- En una producción basada en procesos: el conocimiento es explícito.
+- En la producción basada en las personas: el conocimiento es tácito.
+## Gestión predictiva
+La ingeniería secuencial, también llamada gestión predictiva, tiene como objetivo ofrecer resultados predecibles.
+## Gestión evolutiva: ingeniería concurrente y agilidad
+Tiene como objetivo entregar lo antes posible un producto mínimo viable, e incrementar su valor de forma continua.
+Puede llevarse a cabo con producción basada en procesos (ingeniería concurrente) o con producción basada en personas (agilidad).
+
+<img width="380" alt="image" src="https://user-images.githubusercontent.com/126705295/231800683-3ada2e53-36d9-4f65-a417-416bdecf8a86.png">
 
 # Diferenciando prácticas de principios y valores
+ si el foco está puesto en el proceso y no en el
+conocimiento tácito de las personas no se está haciendo agilidad, sino ingeniería
+concurrente. Cuando se alcanza un flujo de avance iterativo, se puede intentar ir más
+allá. Llega el momento de desaprender las prácticas y de apoyarse en los principios
+y valores de scrum, adaptando éste y otras técnicas y marcos a las características
+concretas del proyecto o del equipo. En la mayoría de empresas ágiles estas prácticas
+se pueden adaptar, y de hecho se adaptan.
