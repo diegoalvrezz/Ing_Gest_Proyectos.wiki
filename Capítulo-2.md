@@ -20,3 +20,6 @@ A su vez, busca explicar la reunión de planificación del Sprint como un evento
 
 Por último, destaca la importancia de la reunión de retrospectiva del Sprint en Scrum. Se describe como una reunión en la que el equipo analiza aspectos operativos de su forma de trabajo y crea un plan de mejoras para aplicarlo en la siguiente iteración. Dejando claro que esta reunión tiene una suma importancia para la mejora continua del proceso en Scrum.
 # Medición y estimación ágil
+El concepto de medición y estimación ágil se puede resumir brevemente como la idea de, medir lo que queda por hacer en lugar de medir lo que ya se ha hecho, y medir utilizando unidades relativas.
+
+Usar unidades relativas como puntos de la historia en una estimación rápida, ayuda a estimar una tarea comparándola con una tarea conocida y comparando la dificultad de la tarea para cada miembro del equipo en función de su experiencia.
