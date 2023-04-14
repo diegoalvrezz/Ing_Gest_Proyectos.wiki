@@ -2,12 +2,18 @@
 Analiza la diferencia entre "fin" y "acción" en el desarrollo de proyectos. Los "jugadores" son personas directamente involucradas en la creación de un producto o servicio, y las "partes interesadas" son otras partes interesadas, como la administración, las ventas, el marketing, los operadores del sistema y el soporte al usuario.
 
  La carta también cuenta la historia de un pollo y un cerdo que están pensando en abrir un restaurante juntos, pero el cerdo se da cuenta de que solo será cierto si el pollo está involucrado. En el mundo de Scrum, a menudo se hace referencia a los encargados de la confirmación como "cerdos" y a los socios como "gallinas" para mostrar la diferencia entre los dos términos del proyecto. 
+
+<img width="543" alt="image" src="https://user-images.githubusercontent.com/126705185/232076796-57b5ef2d-1d99-4953-a07f-176d8c3760b6.png">
+
 # Roles
 Presenta los roles de Product Owner, Developer y Scrum Master en  Scrum, un marco  ágil para la gestión de proyectos. El propietario del producto es responsable de la toma de decisiones del cliente, ordenar y priorizar los elementos de la cartera de productos y mantener una visión clara del producto. 
 
 Los desarrolladores son expertos multifuncionales que colaboran con otros desarrolladores para crear  cada Sprint Increment y comparten la responsabilidad  del desarrollo de productos. El Scrum Master es el responsable de velar por el cumplimiento de las reglas de Scrum, asesorar y capacitar al equipo de trabajo y remover obstáculos para el éxito del proyecto. Todos los roles deben estar familiarizados con Scrum y trabajar juntos para lograr la máxima eficiencia y eficacia en la gestión de proyectos.
 # Artefactos
 Analiza los artefactos utilizados en el marco Scrum, que son herramientas importantes en el proceso de desarrollo de software en equipos ágiles. Se destacan tres artefactos importantes: Product Backlog, Sprint Backlog y Growth. Product Backlog es una lista de verificación dinámica de funciones, mejoras, tecnologías y correcciones de errores que se agregarán a un producto en sprints sucesivos. Representa todo lo que el cliente y otras partes interesadas esperan, y debe reflejar todo lo relacionado con el trabajo en equipo.
+
+<img width="281" alt="image" src="https://user-images.githubusercontent.com/126705185/232076940-fde2be74-5dd4-4719-871f-80fc9e60faab.png">
+
 
  El Sprint Backlog representa los requisitos desde el punto de vista del desarrollador y es una lista de trabajo a realizar durante el sprint para lograr el incremento objetivo. Los incrementos son el resultado de cada sprint. También se mencionan otros artefactos como los gráficos de trabajo pendiente y los gráficos de trabajo pendiente. 
 
